@@ -107,3 +107,18 @@ Include:
 ## Sample Data
 
 A sample input file is included.
+
+---
+
+## If You Try This
+
+If you work through this exercise, I’d be interested in how you approached it.
+
+A few things I’m curious about:
+
+- Where did you start?
+- What tools or languages did you choose, and why?
+- How did you handle imperfect or invalid data?
+- What tradeoffs did you make?
+
+There’s no “right” answer here. I’m more interested in your thinking than the final solution. 
