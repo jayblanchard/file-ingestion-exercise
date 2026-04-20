@@ -1,4 +1,4 @@
-# Activity Processing Exercise
+# File Ingestion Exercise
 
 ## Context
 
